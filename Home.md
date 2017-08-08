@@ -2,7 +2,7 @@ Thanks to Whitney Merrill @wbm312, official cat herder par none, members of the 
 
 Note: Not every badge that made it's way to DEF CON 25 is included...only the badges makers laid down on the table.
 
-Many of these pix, including the amazing overview shot, are courtesy of Cat Murdock @catmurd0ck, photog maximus! R-Click image view full size in a new tab.
+Many of these pix, including the amazing overview shot, are courtesy of Cat Murdock @catmurd0ck, photog maximus! R-Click image open full size in a new tab.
 
 ![](https://user-images.githubusercontent.com/25850208/29092530-7e2f44d6-7c3b-11e7-8d60-e9395ad8feee.jpg)
 
