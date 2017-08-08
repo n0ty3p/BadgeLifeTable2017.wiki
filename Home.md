@@ -1,6 +1,6 @@
-Welcome to the BadgeLifeTable2017 wiki!
+Welcome to the Badge Life Table 2017 wiki!
 
-This is an album / map of the #Badgelife Table from the 2017 Defcon Meetup.
+This is a map and album of the #Badgelife Table from the 2017 Defcon Meetup.
 
 Thanks to Whitney Merrill @wbm312, official cat herder par none, and Cat Murdock @catmurd0ck, photog maximus!
 
