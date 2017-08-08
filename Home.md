@@ -1,7 +1,9 @@
-Welcome to the Badge Life Table 2017 wiki!
+Thanks to Whitney Merrill @wbm312, official cat herder par none, members of the #badgelife slack channel met in a too small room at Caesar's Palace on Thursday July 27th, 2017 - and we got pictures to prove it! 
 
-This is a map and album of the #Badgelife Table from the 2017 Defcon Meetup.
+This wiki documents the contents of the Badgelife Table. 
 
-Thanks to Whitney Merrill @wbm312, official cat herder par none, and Cat Murdock @catmurd0ck, photog maximus!
+Note: Not every badge that made it's way to defcon is included...only the badges makers laid down on the table.
+
+Many of these pix, including the amazing overview shot, are courtesy of Cat Murdock @catmurd0ck, photog maximus!
 
 ![](https://user-images.githubusercontent.com/25850208/29092530-7e2f44d6-7c3b-11e7-8d60-e9395ad8feee.jpg)
