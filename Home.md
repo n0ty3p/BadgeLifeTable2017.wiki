@@ -4,7 +4,7 @@ Note: Not every badge that made it's way to DEF CON 25 is included...only the ba
 
 Many of these pix, including the amazing overview shot, are courtesy of Cat Murdock @catmurd0ck, photog maximus! 
 
-R-Click image open full size in a new tab.
+R-Click image open full size in a new tab. Use the number on each badge to look up details in the Table of Badges.
 
 Picture courtesy @catmurd0ck. Layers by @n0ty3p.
 
