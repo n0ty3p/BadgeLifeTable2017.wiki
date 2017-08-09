@@ -6,7 +6,7 @@ Many of these pix, including the amazing overview shot, are courtesy of Cat Murd
 
 R-Click image open full size in a new tab.
 
-Picture courtesy @catmurd0ck on Twitter. Layers by @n0ty3p.
+Picture courtesy @catmurd0ck. Layers by @n0ty3p.
 
 ![](https://user-images.githubusercontent.com/25850208/29092530-7e2f44d6-7c3b-11e7-8d60-e9395ad8feee.jpg)
 
