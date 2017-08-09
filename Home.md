@@ -8,6 +8,6 @@ R-Click image open full size in a new tab.
 
 ![](https://user-images.githubusercontent.com/25850208/29092530-7e2f44d6-7c3b-11e7-8d60-e9395ad8feee.jpg)
 
-Links to general articles about Defcon indie badges:
+Links to general articles about DEF CON indie badges:
 - https://hackaday.com/2017/08/04/all-the-hardware-badges-of-def-con-25/
 - https://www.engadget.com/2017/07/31/def-con-badge-culture/
